@@ -1,8 +1,8 @@
 = Biometrics Security iTC (BIO-iTC)
 :showtitle:
 :imagesdir: images
-:revnumber: 15
-:revdate: January 7, 2026
+:revnumber: 16
+:revdate: December 4, 2026
 
 == Introduction
 From the CCDB-established Working Group, the Biometrics Security iTC (BIO-iTC for short) was formed. The BIO-iTC consists of members of Certification Bodies, labs, vendors and academia working together to create requirements for biometric security testing.
@@ -14,13 +14,15 @@ https://github.com/biometricITC/[Biometrics iTC GitHub organization]
 To join the BIO-iTC, please send a message to: px-isec-itc-bio-info@ipa.go.jp
 
 == Current Status
-The BIO-iTC has published v2.0 of the PP-Module and Supporting Documents. This version is matched with the final release of Mobile Device Fundamentals PP v3.3, but is targeted to CC:2022. Updates will be made when a CC:2022-compliant version of that PP is released. This release has several updates based on feedback from lab review of the Supporting Document and PP-Configuration. The current Toolbox has not changed since publication in October 2024.
+The BIO-iTC has published v2.1 of the PP-Module and Supporting Documents. This version is matched with the final release of Mobile Device Fundamentals PP v4.0. This release has several updates based on feedback from lab review of the Supporting Document and PP-Configuration. There are new PP-Modules for PAD-L2 and PAD-L3 for a multi-assurance evaluation for PAD to be reviewed at higher attack potentials.
+
+The Toolbox Overview has also been updated to v2.0.
 
 [ditaa, PR_Timeline, png]
 ....
                                   
     +----------+   +----------+   +----------+   +----------+   +----------+   +----------+
-    |          |   |          |   | Public   |   |  cYEL    |   |          |   |          |
+    |          |   |          |   | Public   |   |          |   |          |   | cYEL     |
     | Internal |   |  Public  |   | Review   |   | Proposed |   | Proposed |   | Final    |
     |  Draft   |-->|  Review  |-->| Draft 1  |-->|  Draft   |-->|  Update  |-->| Document |
     |          |   |  Draft 1 |   | Update   |   |          |   |          |   | Published|
@@ -30,19 +32,19 @@ The BIO-iTC has published v2.0 of the PP-Module and Supporting Documents. This v
 
 The <<Current Documents for Review>> section provides links to the documents under review.
 
-The BIO-iTC has published a Proposed Draft v2.1-PD1 of the PP-Module and Supporting Document. This update incorporates changes being made to the Attack Potential tables as well as multi-assurance support for PAD testing at AVA_VAN.2 and AVA_VAN.3 levels.
-
 == Current Documents
 
 === PP-Module and Supporting Documentation
 
-Latest Publication Date:: February 28, 2025
+Latest Publication Date:: December 4, 2026
 
 The following are the currently published and usable documents.
 
+The v2.0 series of the PP-Module and SD are sunset and replaced by v2.1 with the publication of PP_MDF_V4.0 by NIAP.
+
 The v1.1 series of the PP-Module and SD will sunset in line with the sunset of the PP_MDF_V3.3 by NIAP.
 
-.Public Release v2.x Documents
+.Public Release v2.1 Documents (PP_MDF_V4.0 compatible)
 [[v2DocTable]]
 [cols=".^4,^.^1,^.^1,^.^1,^.^1,^.^1,^.^1",options="header"]
 |===
@@ -55,32 +57,48 @@ The v1.1 series of the PP-Module and SD will sunset in line with the sunset of t
 |Links
 
 |collaborative PP-Module for Biometric enrolment and verification - for unlocking the device - [BIOPP-Module]
-|2.0
-|February 28, 2025
-|image:Crystal_Clear_mimetype_pdf.png[link=./v2.0/release/MOD-BIO-v2.0.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.0/release/MOD-BIO-v2.0.html,40,]
+|2.1
+|December 4, 2026
+|image:Crystal_Clear_mimetype_pdf.png[link=./v2.1/release/MOD-BIO-v2.1.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.1/release/MOD-BIO-v2.1.html,40,]
 |
 |
 |
 
 |PP-Configuration for Protection Profile for Mobile Device Fundamentals and collaborative PP-Module for Biometric enrolment and verification - for unlocking the device - [CFG-MDF-BIO]
-|2.0
-|February 28, 2025
-|image:Crystal_Clear_mimetype_pdf.png[link=./v2.0/release/CFG-MDF-BIO-v2.0.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.0/release/CFG-MDF-BIO-v2.0.html,40,]
+|2.1
+|December 4, 2026
+|image:Crystal_Clear_mimetype_pdf.png[link=./v2.1/release/CFG-MDF-BIO-v2.1.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.1/release/CFG-MDF-BIO-v2.1.html,40,]
+|
+|
+|
+
+|Multi-Assurance PP-Configuration for PAD-L2 Biometric Verification - [CFG-MDF-BIO-L2]
+|1.0
+|December 4, 2026
+|image:Crystal_Clear_mimetype_pdf.png[link=./v2.1/release/CFG-MDF-BIO-L2-v1.0.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.1/release/CFG-MDF-BIO-L2-v1.0.html,40,]
+|
+|
+|
+
+|Multi-Assurance PP-Configuration for PAD-L3 Biometric Verification - [CFG-MDF-BIO-L3]
+|1.0
+|December 4, 2026
+|image:Crystal_Clear_mimetype_pdf.png[link=./v2.1/release/CFG-MDF-BIO-L3-v1.0.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.1/release/CFG-MDF-BIO-L3-v1.0.html,40,]
 |
 |
 |
 
 |Supporting Document Mandatory Technical Document: Evaluation Activities for collaborative PP-Module for Biometric enrolment and verification - for unlocking the device - [BIOSD]
-|2.0
-|February 28, 2025
-|image:Crystal_Clear_mimetype_pdf.png[link=./v2.0/release/SD-BIO-v2.0.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.0/release/SD-BIO-v2.0.html,40,]
+|2.1
+|December 4, 2026
+|image:Crystal_Clear_mimetype_pdf.png[link=./v2.1/release/SD-BIO-v2.1.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.1/release/SD-BIO-v2.1.html,40,]
 |
 |
 |
 
 |===
 
-.Public Release v1.x Documents
+.Public Release v1.x Documents (PP_MDF_V3.3 compatible)
 [[v1DocTable]]
 [cols=".^4,^.^1,^.^1,^.^1,^.^1,^.^1,^.^1",options="header"]
 |===
@@ -131,9 +149,9 @@ The v1.1 series of the PP-Module and SD will sunset in line with the sunset of t
 |Links
 
 |Biometric PAD Toolbox Overview [Toolbox]
-|1.2
-|Oct 15, 2024
-|image:Crystal_Clear_mimetype_pdf.png[link=./v1.2/Release/BIO-PAD-Toolbox-Overview-v1.2.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v1.2/Release/BIO-PAD-Toolbox-Overview-v1.2.html,40,]
+|2.0
+|December 4, 2026
+|image:Crystal_Clear_mimetype_pdf.png[link=./v2.0/TB-release/BIO-PAD-Toolbox-Overview-v2.0.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.0/TB-release/BIO-PAD-Toolbox-Overview-v2.0.html,40,]
 |
 |
 |
@@ -148,31 +166,31 @@ The v1.1 series of the PP-Module and SD will sunset in line with the sunset of t
 |Date
 |Link
 
-|PP-Module V2.0 Release package
-|February 28, 2025
-|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-biometrics/releases/tag/PPM2.0,40,]
+|PP-Module v2.1 Release package
+|December 4, 2026
+|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-biometrics/releases/tag/v2.1,40,]
 
-|Supporting Document V2.0 Release package
-|February 28, 2025 (with v2.0 PP-Module)
-|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-biometrics/releases/tag/PPM2.0,40,]
+|Supporting Document v2.1 Release package
+|December 4, 2026 (with v2.1 PP-Module)
+|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-biometrics/releases/tag/v2.1,40,]
 
-|PP-Module V1.1.1 Release package
+|PP-Module v1.1.1 Release package
 |Nov 12, 2024
 |image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-biometrics/releases/tag/PPM1.1.1,40,]
 
-|Supporting Document V1.1.1 Release package
-|Nov 12, 2024 (with current PP-Module)
+|Supporting Document v1.1.1 Release package
+|Nov 12, 2024 (with v1.1.1 PP-Module)
 |image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-biometrics/releases/tag/PPM1.1.1,40,]
 
-|Toolbox Overview V1.2 Release package
-|Oct 15, 2024
-|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-toolboxes/releases/tag/v1.2,40,]
+|Toolbox Overview v2.0 Release package
+|December 4, 2026
+|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-toolboxes/releases/tag/v2.0,40,]
 
 |===
 
 === Presentation Attack Detection Toolboxes
 
-To request access to any toolboxes supporting PAD above Level 1, submit a https://github.com/biometricITC/cPP-toolboxes/issues/new/choose[PAD L2+ Request].
+To request access to any toolboxes supporting PAD above Level 1, submit a https://github.com/biometricITC/cPP-toolboxes/issues/new?template=PAD-L2-req.md[PAD L2+ Request].
 
 .Toolbox Release Packages
 [[Toolboxes]]
@@ -182,25 +200,29 @@ To request access to any toolboxes supporting PAD above Level 1, submit a https:
 |Date
 |Link
 
-|PAD-L1 Eye Toolbox V3 Release package
-|Aug 18, 2022
-|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/Eye-Toolbox/releases/tag/v3,40,]
+|PAD-L1 Eye Toolbox v4 Release package
+|December 4, 2026
+|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/Eye-Toolbox/releases/tag/v4,40,]
 
-|PAD-L1 Face Toolbox V5 Release package
-|Jan 21, 2025
-|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/Face-Toolbox/releases/tag/v5,40,]
+|PAD-L1 Face Toolbox v6 Release package
+|December 4, 2026
+|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/Face-Toolbox/releases/tag/v6,40,]
 
-|PAD-L1 Fingerprint Toolbox V6 Release package
-|Oct 1, 2024
-|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/Fingerprint-Toolbox/releases/tag/v6,40,]
+|PAD-L2 Face Toolbox v1 Release package
+|December 4, 2026
+|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-toolboxes/issues/new?template=PAD-L2-req.md,40,]
 
-|PAD-L2 Fingerprint Toolbox V1 Release package
-|Oct 15, 2024
-|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-toolboxes/issues/new/choose,40,]
+|PAD-L1 Fingerprint Toolbox v7 Release package
+|December 4, 2026
+|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/Fingerprint-Toolbox/releases/tag/v7,40,]
 
-|PAD-L1 Vein Toolbox V3 Release package
-|Aug 18, 2022
-|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/Vein-Toolbox/releases/tag/v3,40,]
+|PAD-L2 Fingerprint Toolbox v2 Release package
+|December 4, 2026
+|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-toolboxes/issues/new?template=PAD-L2-req.md,40,]
+
+|PAD-L1 Vein Toolbox v4 Release package
+|December 4, 2026
+|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/Vein-Toolbox/releases/tag/v4,40,]
 
 |===
 
@@ -233,34 +255,12 @@ The following are the documents are intended to support Public Reviews:
 
 == Current Documents for Review
 
-*_v2.1 Proposed Draft 1_*
+*_none_*
 
-Publication Date:: January 7, 2026
-End of Comment Period:: February 7, 2026
-
-.Proposed Draft-1 v2.1 Documents
-[[v21PD1DocTable]]
-[cols=".^5,^.^1,^.^1",options="header"]
-|===
-|Title |Version |Links
-
-|Proposed Draft Overview
-|
-|image:Crystal_Clear_mimetype_pdf.png[link=./v2.1/Proposed-Draft-1/BIO-v2.1-PD1-Proposed_Draft_Overview.pdf,40,]
-
-|collaborative PP-Module for Mobile biometric enrolment and verification - for unlocking the device - [BIOPP-Module]
-|2.1
-|image:Crystal_Clear_mimetype_pdf.png[link=./v2.1/Proposed-Draft-1/MOD-BIO-enrl-v2.1-PD1.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.1/Proposed-Draft-1/MOD-BIO-enrl-v2.1-PD1.html,40,]
+Publication Date:: TBD
+End of Comment Period:: TBD
 
 
-|Supporting Document Mandatory Technical Document: Evaluation Activities for collaborative PP-Module for Mobile biometric enrolment and verification - for unlocking the device - [BIOSD]
-|2.1
-|image:Crystal_Clear_mimetype_pdf.png[link=./v2.1/Proposed-Draft-1/SD-BIO-enrl-v2.1-PD1.pdf,40,]  image:iconfinder_HTML_Logo_65687.png[link=./v2.1/Proposed-Draft-1/SD-BIO-enrl-v2.1-PD1.html,40,]
-
-|PP-Module V2.1-PD1 Release package
-|
-|image:GitHub-Mark-64px.png[link=https://github.com/biometricITC/cPP-biometrics/releases/tag/2.1-PD1,40,]
-|===
 
 == Public Review Archive
 Previous public review updates (with links to the documents under review) can be found at the link:./PR-archive.html[Public Release Archive].

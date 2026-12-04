@@ -3,8 +3,8 @@
 :toc: macro
 :imagesdir: images
 :icons: font
-:revnumber: 2
-:revdate: January 6, 2024
+:revnumber: 3
+:revdate: December 4, 2024
 
 :iTC-longame: Biometrics Security
 :iTC-shortname: BIO-iTC
@@ -17,7 +17,55 @@
 This page lists the various cPPs and PP-Modules that are approved by the {iTC-shortname} to be used in conjunction with the {pp-name} in PP-Configurations.
 
 == Approved Components
-.Allowed Components
+
+.Allowed Components for v2.1
+[%header,cols=".^1,.^1,.^1,.^1,.^1,.^2"]
+|===
+|PP/PP-Module 
+|Doc Version/Date
+|Date Approved
+|Responsible Org
+|Link
+|Description
+
+|Protection Profile for Mobile Device Fundamentals
+|v4.0, December 4, 2026
+|December 4, 2026
+|NIAP
+|https://www.niap-ccevs.org/protectionprofiles/468
+|Base-PP for Mobile Devices
+
+|PP-Module for Bluetooth
+|v2.0, December 4, 2026
+|December 4, 2026
+|NIAP
+|https://www.niap-ccevs.org/protectionprofiles/425
+|Bluetooth module for Mobile Devices
+
+|PP-Module for MDM Agent
+|v2.0, December 4, 2026
+|December 4, 2026
+|NIAP
+|https://www.niap-ccevs.org/protectionprofiles/441
+|MDM Agent module for Mobile Devices
+
+|PP-Module for VPN Client
+|v3.0, September 30, 2025
+|December 4, 2026
+|NIAP
+|https://www.niap-ccevs.org/protectionprofiles/522
+|IPsec VPN client module
+
+|PP-Module for Wireless Local Area Network (WLAN) Client
+|v2.0, December 4, 2026
+|December 4, 2026
+|NIAP
+|https://www.niap-ccevs.org/protectionprofiles/463
+|WLAN (Wi-Fi) client module
+
+|===
+
+.Allowed Components for v1.1
 [%header,cols=".^1,.^1,.^1,.^1,.^1,.^2"]
 |===
 |PP/PP-Module 
